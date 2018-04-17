@@ -10,7 +10,6 @@ The interval graph class extends the graph class to an interval graph. Since the
 * getType
 * getAllEdges
 * getEdge
-* getEdgeFatory
 * getEdgeSource
 * getEdgeTarget
 * getEdgeWeight
@@ -28,3 +27,4 @@ The interval graph class extends the graph class to an interval graph. Since the
 * removeAllEdges
 * removeEdge
 * setEdgeWeight
+* getEdgeFactory
